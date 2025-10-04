@@ -4,10 +4,16 @@ public class Program
 {
     static void Main(String[] args)
     {
-        int number = 10;
-        number++;
-        Console.WriteLine(number);
-        number--;
-        Console.Write(number);
+        int num1 = 10;
+        Console.WriteLine(num1);
+        Console.WriteLine(num1++);
+        Console.WriteLine(num1--);
+        Console.WriteLine(num1);
+
+        int num2 = 10;
+        Console.WriteLine(num2);
+        Console.WriteLine(++num2);
+        Console.WriteLine(--num2);
+        Console.Write(num2);
     }
 }
