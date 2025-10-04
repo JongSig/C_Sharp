@@ -5,6 +5,6 @@ class Program
 {
     static void Main(String[] args)
     {
-        Console.Write(52 + 273);
+        Console.Write(5 + 2 + 2);
     }
 }
