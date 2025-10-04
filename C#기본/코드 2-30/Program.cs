@@ -8,7 +8,7 @@ class Program
         double b = 103.32;
 
         Console.WriteLine(a + b);
-        Console.WriteLine(a - b);
+        Console.WriteLine((a - b).ToString("F3"));
         Console.WriteLine(a * b);
         Console.WriteLine(a / b);
     }
