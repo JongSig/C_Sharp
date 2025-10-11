@@ -1,6 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
 using System;
-class Program
+/*class Program
 {
     static void Main(string[] args)
     {
@@ -26,6 +26,18 @@ class Program
                     state = false;
                     break;
             }
+        }
+    }
+}*/
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        int i = 10;
+        while((i--) > 0)
+        {
+            Console.WriteLine(i);
         }
     }
 }
