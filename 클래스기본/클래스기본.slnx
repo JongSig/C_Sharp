@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="심화5-01/심화5-01.csproj" Id="cb7d46c7-9dc6-4389-a536-e6f0b2276cf6" />
+  <Project Path="심화5-02/심화5-02.csproj" Id="4cddb2f4-bd03-4ff6-8ac4-ea06eec2b47f" />
+  <Project Path="예제5-01/예제5-01.csproj" Id="ceb4d6b9-cb6e-4530-acdf-1129f4d4e004" />
+  <Project Path="예제5-02/예제5-02.csproj" Id="26034273-23a8-45f3-adbc-500153f76b6f" />
+  <Project Path="예제5-03/예제5-03.csproj" Id="c6479c07-a14a-4111-90ca-1dc912d620b2" />
+  <Project Path="예제5-04/예제5-04.csproj" Id="6ed95b9f-5173-486f-a218-240ca8793b24" />
+  <Project Path="예제5-05/예제5-05.csproj" Id="c4a16f54-d107-455a-a511-452c99eed26c" />
+  <Project Path="예제5-06/예제5-06.csproj" Id="63023971-c9fb-46ad-a2fe-731a0f483fdb" />
+  <Project Path="예제5-07/예제5-07.csproj" Id="92d6c187-1430-47a6-8385-4a82722283a5" />
+  <Project Path="코드5-05/코드5-05.csproj" Id="8d8625ff-9fe7-4654-b9ce-53c0ea6af820" />
+  <Project Path="코드5-15/코드5-15.csproj" Id="7f595e0f-7f52-4709-b2c3-6647a87f03cc" />
+  <Project Path="한 발 나가기 01/한 발 나가기 01.csproj" Id="9c846bc7-f4ee-45c1-9690-9c75fa4af12a" />
+</Solution>
