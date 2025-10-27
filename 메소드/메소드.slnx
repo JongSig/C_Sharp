@@ -1,0 +1,26 @@
+<Solution>
+  <Project Path="실습6-01/실습6-01.csproj" />
+  <Project Path="실습6-02/실습6-02.csproj" />
+  <Project Path="실습6-03/실습6-03.csproj" />
+  <Project Path="실습6-04/실습6-04.csproj" Id="08392468-ac76-4c31-ae68-ff63c17696b2" />
+  <Project Path="예제6-01/예제6-01.csproj" />
+  <Project Path="예제6-02/예제6-02.csproj" />
+  <Project Path="예제6-03/예제6-03.csproj" />
+  <Project Path="예제6-04/예제6-04.csproj" />
+  <Project Path="예제6-05/예제6-05.csproj" />
+  <Project Path="예제6-06/예제6-06.csproj" />
+  <Project Path="예제6-07/예제6-07.csproj" Id="8b9a8078-360d-4fd3-87c2-d0acf8046f3d" />
+  <Project Path="예측6-01/예측6-01.csproj" />
+  <Project Path="예측6-02/예측6-02.csproj" />
+  <Project Path="예측6-03/예측6-03.csproj" Id="31d4ece0-b4b8-491e-84a6-4ecc4a1164e9" />
+  <Project Path="예측6-04/예측6-04.csproj" Id="73679223-dbd6-48c0-b5c0-9b234a220b3a" />
+  <Project Path="응용예제6-2/응용예제6-2.csproj" Id="be854a98-739a-452e-b441-ff2b76853227" />
+  <Project Path="코드6-02/코드6-02.csproj" />
+  <Project Path="코드6-03/코드6-03.csproj" />
+  <Project Path="코드6-20/코드6-20.csproj" Id="9e971acd-7834-4086-a098-d80303e90ea0" />
+  <Project Path="코드6-28/코드6-28.csproj" Id="6e79182e-28e3-4407-bfe0-a53c13936d59" />
+  <Project Path="코드6-30/코드6-30.csproj" Id="f5124cd4-c1d8-4c06-b11c-624b13ab4344" />
+  <Project Path="코드6-32/코드6-32.csproj" Id="91c69afa-3f20-4801-84a3-c0c776daedcb" />
+  <Project Path="코드6-35/코드6-35.csproj" Id="718e7b96-1603-47f7-9c3c-396ab6d1b019" />
+  <Project Path="한 반 나가기 01/한 반 나가기 01.csproj" Id="2a42b3e9-b9f3-4fed-9e29-477a3863747a" />
+</Solution>
